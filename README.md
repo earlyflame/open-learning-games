@@ -2,7 +2,7 @@
 
 Free 3D learning games for kids. Each game is a single HTML file built with [three.js](https://threejs.org/) that runs in the browser on a phone or a computer. There are no ads, no accounts and no tracking.
 
-**▶ Play now: https://frozenprakash.github.io/open-learning-games/**
+**▶ Play now: https://earlyflame.github.io/open-learning-games/**
 
 Grade 1 is ready. Topics follow the CBSE / NCERT syllabus, so most of it suits any Grade 1 child. Other grades are welcome: see [Contributing](CONTRIBUTING.md).
 
@@ -12,13 +12,13 @@ Grade 1 is ready. Topics follow the CBSE / NCERT syllabus, so most of it suits a
 
 | Game | Subject | What it teaches |
 |---|---|---|
-| [🎈 Balloon Pop Party](https://frozenprakash.github.io/open-learning-games/grade-1/maths/balloon-pop-party.html) | Maths | Counting, numbers to 100, before / after / between, simple sums |
-| [🚀 Number Blaster](https://frozenprakash.github.io/open-learning-games/grade-1/maths/number-blaster.html) | Maths | Adding and taking away to 20, missing numbers, doubles, making 10 |
-| [🧱 Number Tower](https://frozenprakash.github.io/open-learning-games/grade-1/maths/number-tower.html) | Maths | Tens and ones with 3D blocks, 10 more / 10 less, groups of 2, 5 and 10 |
-| [🍕 Pizza Party](https://frozenprakash.github.io/open-learning-games/grade-1/maths/pizza-party.html) | Maths | Equal parts, halves, quarters, sharing equally |
-| [🔍 Shape Hunter](https://frozenprakash.github.io/open-learning-games/grade-1/maths/shape-hunter.html) | Maths | Spheres, cubes, cuboids, cylinders and cones: which roll and which stack |
-| [🛒 Money Market](https://frozenprakash.github.io/open-learning-games/grade-1/maths/money-market.html) | Maths | Indian coins and notes, counting money, paying the exact price, change |
-| [🏮 Word Lanterns](https://frozenprakash.github.io/open-learning-games/grade-1/english/word-lanterns.html) | English | Reading sight words aloud: the microphone lights the lantern |
+| [🎈 Balloon Pop Party](https://earlyflame.github.io/open-learning-games/grade-1/maths/balloon-pop-party.html) | Maths | Counting, numbers to 100, before / after / between, simple sums |
+| [🚀 Number Blaster](https://earlyflame.github.io/open-learning-games/grade-1/maths/number-blaster.html) | Maths | Adding and taking away to 20, missing numbers, doubles, making 10 |
+| [🧱 Number Tower](https://earlyflame.github.io/open-learning-games/grade-1/maths/number-tower.html) | Maths | Tens and ones with 3D blocks, 10 more / 10 less, groups of 2, 5 and 10 |
+| [🍕 Pizza Party](https://earlyflame.github.io/open-learning-games/grade-1/maths/pizza-party.html) | Maths | Equal parts, halves, quarters, sharing equally |
+| [🔍 Shape Hunter](https://earlyflame.github.io/open-learning-games/grade-1/maths/shape-hunter.html) | Maths | Spheres, cubes, cuboids, cylinders and cones: which roll and which stack |
+| [🛒 Money Market](https://earlyflame.github.io/open-learning-games/grade-1/maths/money-market.html) | Maths | Indian coins and notes, counting money, paying the exact price, change |
+| [🏮 Word Lanterns](https://earlyflame.github.io/open-learning-games/grade-1/english/word-lanterns.html) | English | Reading sight words aloud: the microphone lights the lantern |
 
 ## How the games work
 
